@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/opt/ros/humble/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_common/isaac_common/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_common/isaac_ros_common/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_nvblox/nvblox_examples/nvblox_image_padding/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_nvblox/nvblox_examples/realsense_splitter/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_nvblox/nvblox_nav2/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_nvblox/nvblox_ros/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_nvblox/nvblox_ros_common/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_nvblox/nvblox_rviz_plugin/include/**",
+        "/home/jetson/anav/anav_ws/src/isaac_ros_visual_slam/isaac_ros_visual_slam/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-arm64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

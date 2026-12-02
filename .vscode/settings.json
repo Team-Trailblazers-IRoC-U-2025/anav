@@ -1,0 +1,26 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/workspaces/isaac_ros-dev/build/nvblox_test",
+        "/home/jetson/anav/anav_ws/install/nvblox_test/lib/python3.10/site-packages",
+        "/workspaces/isaac_ros-dev/build/navigation",
+        "/home/jetson/anav/anav_ws/install/navigation/lib/python3.10/site-packages",
+        "/workspaces/isaac_ros-dev/build/nvblox_ros_python_utils",
+        "/home/jetson/anav/anav_ws/install/nvblox_ros_python_utils/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/workspaces/isaac_ros-dev/build/nvblox_test",
+        "/home/jetson/anav/anav_ws/install/nvblox_test/lib/python3.10/site-packages",
+        "/workspaces/isaac_ros-dev/build/navigation",
+        "/home/jetson/anav/anav_ws/install/navigation/lib/python3.10/site-packages",
+        "/workspaces/isaac_ros-dev/build/nvblox_ros_python_utils",
+        "/home/jetson/anav/anav_ws/install/nvblox_ros_python_utils/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "editor.formatOnSave": true,
+    "black-formatter.args": [
+        "--line-length=120"
+    ]
+}
